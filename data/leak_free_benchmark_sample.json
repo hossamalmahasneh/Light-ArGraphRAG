@@ -1,0 +1,23 @@
+[
+  {
+    "query_id": "LF-MH-001",
+    "query_type": "inter_law_multi_hop",
+    "query_ar": "ما هي الصلاحيات الضبطية الممنوحة لمفتشي العمل عند ضبط مخالفات أحكام العمل وكيف تُنظم إجراءات التفتيش والضبط القضائي؟",
+    "gold_articles": ["ART::LABOR::9", "ART::CRIM_PROC::8"],
+    "relation_type": "CITES_EXTERNAL_LAW"
+  },
+  {
+    "query_id": "LF-MH-002",
+    "query_type": "inter_law_multi_hop",
+    "query_ar": "في حال خلو التشريع المنظم للشركات من نص يحكم مسألة تجارية معينة، ما هو التسلسل التشريعي الواجب تطبيقه على النزاع؟",
+    "gold_articles": ["ART::COMPANIES::3", "ART::COMMERCIAL::2"],
+    "relation_type": "CITES_EXTERNAL_LAW"
+  },
+  {
+    "query_id": "LF-MH-003",
+    "query_type": "intra_law_multi_hop",
+    "query_ar": "ما هي شروط استحقاق العامل لمكافأة نهاية الخدمة وحالات الحرمان منها عند إنهاء العقد دون إشعار؟",
+    "gold_articles": ["ART::LABOR::32", "ART::LABOR::28"],
+    "relation_type": "REFERS_TO_ARTICLE"
+  }
+]
